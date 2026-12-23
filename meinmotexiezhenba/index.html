@@ -1,0 +1,801 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>美女模特写真_时尚人像摄影作品_写真拍摄指南</title>
+<meta name="description" content="美女模特写真专业展示平台，汇聚时尚人像、光影造型与写真拍摄指南，提供风格解析、模特资讯与作品欣赏，发现属于你的镜头魅力。">
+<meta name="keywords" content="美女模特写真,时尚人像摄影,写真模特,人像摄影作品,写真拍摄指南">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="美女模特写真_时尚人像摄影作品_写真拍摄指南">
+<meta property="og:description" content="美女模特写真作品与拍摄指南，风格解析、光影造型、模特资讯一站式呈现。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#b04a6e;
+  --brand-dark:#7d2f4c;
+  --brand-light:#f3e3ea;
+  --accent:#2f6f73;
+  --accent-soft:#dceced;
+  --ink:#22202a;
+  --ink-soft:#5b5766;
+  --line:#e6e1e7;
+  --surface:#ffffff;
+  --surface-alt:#faf6f8;
+  --radius:16px;
+  --shadow-sm:0 2px 10px rgba(60,30,50,.07);
+  --shadow-md:0 10px 30px rgba(60,30,50,.12);
+  --maxw:1180px;
+  --fs-base:1rem;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  font-size:clamp(.95rem,1.6vw,1.05rem);
+  line-height:1.85;
+  color:var(--ink);
+  background:var(--surface);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+button{font-family:inherit;cursor:pointer}
+.wrap{width:min(100% - 2.2rem,var(--maxw));margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:inline-flex;align-items:center;gap:.55rem;font-weight:700;font-size:1.15rem;color:var(--brand-dark);letter-spacing:.04em;text-decoration:none}
+.logo:hover{text-decoration:none}
+.logo-mark{width:1.9rem;height:1.9rem;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent));display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:700}
+.nav-toggle{
+  display:none;background:var(--brand-light);border:1px solid var(--line);
+  color:var(--brand-dark);width:2.6rem;height:2.6rem;border-radius:12px;font-size:1.15rem;
+}
+.site-nav ul{list-style:none;display:flex;gap:1.1rem;margin:0;padding:0}
+.site-nav a{
+  color:var(--ink-soft);font-size:.95rem;padding:.35rem .2rem;border-bottom:2px solid transparent;display:inline-block;
+}
+.site-nav a:hover{color:var(--brand-dark);border-bottom-color:var(--brand);text-decoration:none}
+.site-nav a[aria-current="true"]{color:var(--brand-dark);border-bottom-color:var(--brand)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:linear-gradient(120deg,#3a1b2a 0%,#7d2f4c 45%,#2f6f73 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 78% 22%,rgba(255,255,255,.18),transparent 55%);
+}
+.hero-inner{
+  position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;
+  align-items:center;padding:clamp(2.4rem,6vw,4.6rem) 0;
+}
+.eyebrow{font-size:.82rem;letter-spacing:.22em;text-transform:uppercase;color:rgba(255,255,255,.78);margin:0 0 .9rem}
+.hero h1{font-size:clamp(1.7rem,4.4vw,2.9rem);line-height:1.3;margin:0 0 1rem;font-weight:700}
+.hero p{color:rgba(255,255,255,.88);margin:0 0 1.4rem;max-width:34rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-size:.95rem;font-weight:600;
+  border:1px solid transparent;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:#fff;color:var(--brand-dark)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.22);text-decoration:none}
+.btn-ghost{background:transparent;border-color:rgba(255,255,255,.6);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.14);text-decoration:none}
+.hero-mosaic{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}
+.hero-mosaic img{border-radius:14px;box-shadow:0 14px 34px rgba(0,0,0,.28);object-fit:cover;aspect-ratio:3/4;width:100%}
+.hero-mosaic img:nth-child(2){margin-top:1.6rem}
+
+/* section base */
+section{padding:clamp(2.6rem,6vw,4.4rem) 0}
+.section-alt{background:var(--surface-alt)}
+.section-head{max-width:46rem;margin-bottom:2rem}
+.section-head h2{font-size:clamp(1.35rem,3vw,1.95rem);margin:0 0 .6rem;line-height:1.4}
+.section-head p{color:var(--ink-soft);margin:0}
+.tag-chip{display:inline-block;background:var(--brand-light);color:var(--brand-dark);font-size:.78rem;padding:.22rem .7rem;border-radius:999px;margin-bottom:.7rem;letter-spacing:.06em}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.stat{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem;text-align:center;box-shadow:var(--shadow-sm);
+}
+.stat strong{display:block;font-size:clamp(1.3rem,3vw,1.8rem);color:var(--brand-dark)}
+.stat span{color:var(--ink-soft);font-size:.86rem}
+
+/* filter + cards */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.6rem}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;background:var(--surface);border:1px solid var(--line);
+  border-radius:999px;padding:.4rem .9rem;flex:1 1 240px;min-width:200px;box-shadow:var(--shadow-sm);
+}
+.search-box input{border:none;outline:none;flex:1;font-size:.94rem;background:transparent;color:var(--ink)}
+.search-box input::placeholder{color:#9b95a4}
+.search-box button{border:none;background:var(--brand);color:#fff;border-radius:999px;padding:.3rem .9rem;font-size:.85rem}
+.search-box button:hover{background:var(--brand-dark)}
+.filters{display:flex;flex-wrap:wrap;gap:.5rem}
+.filter-btn{
+  border:1px solid var(--line);background:var(--surface);color:var(--ink-soft);
+  border-radius:999px;padding:.38rem 1rem;font-size:.86rem;transition:all .2s;
+}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.filter-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-hint{font-size:.85rem;color:var(--ink-soft);margin:0 0 1.2rem}
+.card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;box-shadow:var(--shadow-sm);
+  transition:transform .25s ease,box-shadow .25s ease;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-md)}
+.card-media{position:relative;overflow:hidden}
+.card-media img{aspect-ratio:4/5;object-fit:cover;width:100%;transition:transform .5s ease}
+.card:hover .card-media img{transform:scale(1.05)}
+.badge{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(34,32,42,.72);color:#fff;
+  font-size:.74rem;padding:.18rem .6rem;border-radius:999px;backdrop-filter:blur(4px);
+}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{font-size:1.05rem;margin:0;line-height:1.5}
+.card-body p{font-size:.9rem;color:var(--ink-soft);margin:0;flex:1}
+.card-meta{font-size:.78rem;color:#8b8496;display:flex;gap:.7rem;flex-wrap:wrap}
+.card-actions{display:flex;gap:.55rem;flex-wrap:wrap;margin-top:.35rem}
+.act{
+  border:1px solid var(--line);background:var(--surface-alt);color:var(--ink-soft);
+  border-radius:999px;padding:.3rem .8rem;font-size:.82rem;transition:all .2s;
+  display:inline-flex;align-items:center;gap:.28rem;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-dark)}
+.act.liked{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark)}
+.act.saved{background:var(--accent-soft);border-color:var(--accent);color:var(--accent)}
+
+/* split feature */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow-md);aspect-ratio:4/3;object-fit:cover;width:100%}
+.split h2{font-size:clamp(1.35rem,3vw,1.9rem);margin:0 0 .8rem;line-height:1.4}
+.split p{color:var(--ink-soft);margin:0 0 1rem}
+.check-list{list-style:none;padding:0;margin:0;display:grid;gap:.6rem}
+.check-list li{position:relative;padding-left:1.7rem;color:var(--ink-soft);font-size:.94rem}
+.check-list li::before{
+  content:"✓";position:absolute;left:0;top:0;color:var(--brand);font-weight:700;
+  background:var(--brand-light);width:1.2rem;height:1.2rem;border-radius:50%;
+  display:grid;place-items:center;font-size:.72rem;line-height:1;
+}
+
+/* article list */
+.article-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.article{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem;
+  box-shadow:var(--shadow-sm);transition:border-color .2s,transform .2s;
+}
+.article:hover{border-color:var(--brand);transform:translateY(-3px)}
+.article .date{font-size:.78rem;color:#8b8496;letter-spacing:.04em}
+.article h3{font-size:1rem;margin:.35rem 0 .5rem;line-height:1.55}
+.article p{font-size:.9rem;color:var(--ink-soft);margin:0}
+
+/* faq */
+.faq-list{display:grid;gap:.75rem;max-width:52rem}
+.faq-item{border:1px solid var(--line);border-radius:12px;background:var(--surface);overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:none;padding:1rem 1.1rem;
+  font-size:.98rem;font-weight:600;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--brand-dark)}
+.faq-q .plus{color:var(--brand);font-size:1.1rem;transition:transform .25s}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-a p{margin:0 0 1rem;font-size:.92rem;color:var(--ink-soft)}
+.faq-item.open .faq-a{max-height:26rem}
+
+/* cta */
+.cta{
+  background:linear-gradient(115deg,var(--brand-dark),var(--brand) 55%,var(--accent));
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,5vw,3rem);text-align:center;
+  box-shadow:var(--shadow-md);
+}
+.cta h2{font-size:clamp(1.35rem,3vw,2rem);margin:0 0 .7rem;color:#fff}
+.cta p{color:rgba(255,255,255,.9);max-width:40rem;margin:0 auto 1.4rem}
+.cta .btn-primary:hover{box-shadow:0 12px 28px rgba(0,0,0,.28)}
+
+/* footer */
+.site-footer{background:#1d1a24;color:#c8c3d2;padding:2.6rem 0 1.6rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem}
+.site-footer a{color:#c8c3d2;font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;font-size:.82rem;color:#9691a4;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* back to top + toast */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;z-index:70;width:2.8rem;height:2.8rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.05rem;box-shadow:var(--shadow-md);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark);transform:translateY(-3px)}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,1.4rem);z-index:90;
+  background:rgba(34,32,42,.94);color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.empty{grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:2rem;border:1px dashed var(--line);border-radius:var(--radius)}
+
+@media (max-width:1024px){
+  .card-grid,.article-grid{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem}
+  .hero-mosaic{max-width:420px}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;justify-content:center}
+  .site-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 1.1rem 1rem;box-shadow:var(--shadow-md);
+  }
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;gap:.2rem}
+  .site-nav a{padding:.6rem .2rem;border-bottom:1px solid var(--line);width:100%}
+  .split{grid-template-columns:1fr}
+  .card-grid,.article-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-mosaic{grid-template-columns:1fr 1fr}
+}
+@media (max-width:480px){
+  .stats{grid-template-columns:1fr 1fr}
+  .hero-actions .btn{flex:1 1 100%;text-align:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="美女模特写真 首页">
+      <span class="logo-mark" aria-hidden="true">魅</span>美女模特写真
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="打开导航菜单" aria-expanded="false" aria-controls="siteNav">☰</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#gallery" aria-current="true">作品画廊</a></li>
+        <li><a href="#style">风格解析</a></li>
+        <li><a href="#guide">拍摄指南</a></li>
+        <li><a href="#news">写真资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">预约拍摄</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <p class="eyebrow">Portrait &amp; Editorial Photography</p>
+        <h1>美女模特写真：把光影与神态，定格成你的专属影像</h1>
+        <p>从妆造、布光到镜头语言，我们以专业的美女模特写真团队，为每一位出镜者量身打造可收藏、可传播的人像作品。无论你偏爱清透自然风、都市高级感，还是光影叙事质感，这里都有可参考的风格范本与完整拍摄策略。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#gallery">浏览写真作品</a>
+          <a class="btn btn-ghost" href="#guide">查看拍摄指南</a>
+        </div>
+      </div>
+      <div class="hero-mosaic" aria-hidden="false">
+        <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=600&q=70" alt="美女模特写真——柔光棚拍中的女性人像特写" loading="lazy">
+        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=600&q=70" alt="美女模特写真——自然光下的都市女性肖像" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="stats-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag-chip">数据一览</span>
+        <h2 id="stats-title">以专业积累支撑每一次美女模特写真</h2>
+        <p>长期的人像拍摄经验，让我们更懂得如何用光线、构图与情绪引导，呈现每位模特最有辨识度的一面。</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><strong>12+</strong><span>年人像拍摄沉淀</span></div>
+        <div class="stat"><strong>3600+</strong><span>已交付写真作品</span></div>
+        <div class="stat"><strong>860+</strong><span>合作模特与素人</span></div>
+        <div class="stat"><strong>96%</strong><span>客户复约与推荐率</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery" class="section-alt" aria-labelledby="gallery-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag-chip">作品画廊</span>
+        <h2 id="gallery-title">精选美女模特写真作品</h2>
+        <p>不同风格、不同光线条件下的人像呈现。可通过关键词搜索或标签筛选，快速找到你感兴趣的美女模特写真方向。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索风格、场景或关键词，如「光影」「都市」" aria-label="搜索写真作品">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+        <div class="filters" role="group" aria-label="按风格筛选">
+          <button class="filter-btn" data-filter="all" aria-pressed="true">全部</button>
+          <button class="filter-btn" data-filter="自然" aria-pressed="false">自然清透</button>
+          <button class="filter-btn" data-filter="都市" aria-pressed="false">都市高级</button>
+          <button class="filter-btn" data-filter="光影" aria-pressed="false">光影叙事</button>
+          <button class="filter-btn" data-filter="复古" aria-pressed="false">复古胶片</button>
+        </div>
+      </div>
+      <p class="result-hint" id="resultHint" aria-live="polite">共展示 6 组美女模特写真作品</p>
+
+      <div class="card-grid" id="cardGrid">
+        <article class="card" data-tags="自然 清透 窗光">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=700&q=70" alt="美女模特写真——窗边自然光下的清透写真" loading="lazy">
+            <span class="badge">自然清透</span>
+          </div>
+          <div class="card-body">
+            <h3>窗光微情绪：白衬衫自然系写真</h3>
+            <p>以柔和的窗侧光塑造面部轮廓，低饱和背景让人物成为绝对主体。适合初次尝试美女模特写真的素人模特，成片干净耐看。</p>
+            <div class="card-meta"><span>拍摄时长 2h</span><span>妆造：裸妆</span></div>
+            <div class="card-actions">
+              <button class="act like-btn" type="button" aria-pressed="false">♡ <span class="like-num">128</span></button>
+              <button class="act save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy-btn" type="button">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="都市 高级 街拍">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=700&q=70" alt="美女模特写真——都市街景中的高级感女性写真" loading="lazy">
+            <span class="badge">都市高级</span>
+          </div>
+          <div class="card-body">
+            <h3>都市轮廓：玻璃幕墙下的高级感</h3>
+            <p>利用建筑线条与冷调背景，与暖色肤色形成对比，突出妆容质感与眼神力量。整体风格克制，适合个人形象照与时尚投稿。</p>
+            <div class="card-meta"><span>拍摄时长 3h</span><span>妆造：轻烟熏</span></div>
+            <div class="card-actions">
+              <button class="act like-btn" type="button" aria-pressed="false">♡ <span class="like-num">206</span></button>
+              <button class="act save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy-btn" type="button">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="光影 叙事 棚拍">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=700&q=70" alt="美女模特写真——硬光投射条纹光影的棚拍人像" loading="lazy">
+            <span class="badge">光影叙事</span>
+          </div>
+          <div class="card-body">
+            <h3>条纹光影：一束光讲一个故事</h3>
+            <p>硬光配合百叶与镂空道具，在人物面部形成规律光影结构，画面层次分明。光影叙事类美女模特写真更适合强调轮廓与神秘感。</p>
+            <div class="card-meta"><span>拍摄时长 2.5h</span><span>妆造：哑光肌</span></div>
+            <div class="card-actions">
+              <button class="act like-btn" type="button" aria-pressed="false">♡ <span class="like-num">173</span></button>
+              <button class="act save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy-btn" type="button">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="复古 胶片 暖调">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?auto=format&fit=crop&w=700&q=70" alt="美女模特写真——复古暖调胶片感女性半身像" loading="lazy">
+            <span class="badge">复古胶片</span>
+          </div>
+          <div class="card-body">
+            <h3>暖调胶片：回到旧时光的温柔</h3>
+            <p>通过暖调白平衡与轻微颗粒感，营造胶片年代感。服装选择针织与格纹，动作以松弛、随性为主，成片富有故事性与生活气息。</p>
+            <div class="card-meta"><span>拍摄时长 2h</span><span>妆造：奶油肌</span></div>
+            <div class="card-actions">
+              <button class="act like-btn" type="button" aria-pressed="false">♡ <span class="like-num">142</span></button>
+              <button class="act save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy-btn" type="button">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="都市 黑白 极简">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?auto=format&fit=crop&w=700&q=70" alt="美女模特写真——黑白极简背景的女性侧脸人像" loading="lazy">
+            <span class="badge">都市高级</span>
+          </div>
+          <div class="card-body">
+            <h3>黑白极简：只留轮廓与眼神</h3>
+            <p>去除色彩干扰后，光影过渡成为画面主角。通过侧逆光勾勒下颌线与发丝，强调人物气质与神态，是经典的黑白美女模特写真拍法。</p>
+            <div class="card-meta"><span>拍摄时长 1.5h</span><span>妆造：裸感</span></div>
+            <div class="card-actions">
+              <button class="act like-btn" type="button" aria-pressed="false">♡ <span class="like-num">118</span></button>
+              <button class="act save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy-btn" type="button">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="自然 户外 逆光">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1488426862026-3ee34a7d66df?auto=format&fit=crop&w=700&q=70" alt="美女模特写真——户外逆光氛围感女性写真" loading="lazy">
+            <span class="badge">自然清透</span>
+          </div>
+          <div class="card-body">
+            <h3>逆光氛围：日落前四十分钟</h3>
+            <p>把握黄金时段逆光，配合反光板补亮面部，让发丝边缘发光，画面通透柔和。户外美女模特写真最考验光线时机与补光细节。</p>
+            <div class="card-meta"><span>拍摄时长 2h</span><span>妆造：清透水光</span></div>
+            <div class="card-actions">
+              <button class="act like-btn" type="button" aria-pressed="false">♡ <span class="like-num">189</span></button>
+              <button class="act save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy-btn" type="button">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="style" aria-labelledby="style-title">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <div class="section-head">
+            <span class="tag-chip">风格解析</span>
+            <h2 id="style-title">美女模特写真风格怎么选？先看气质，再定光线</h2>
+          </div>
+          <p>写真的核心不是堆砌布景，而是让风格为人服务。清透自然风适合面部线条柔和、气质松弛的模特；都市高级风强调轮廓与克制情绪，适合五官立体、表现力强的出镜者；光影叙事风则以明暗对比制造情绪张力，适合喜欢强烈视觉记忆点的作品；复古胶片风偏重氛围与故事，适合日常感与生活化的表达。</p>
+          <p>在实际沟通中，我们会先通过一次简短的风格问卷了解你的偏好、服装计划与使用场景，再确定妆造、场地与光线方案。这样产出的美女模特写真既符合个人气质，也便于后续用于社交平台封面、个人形象宣传或作品集。</p>
+          <ul class="check-list">
+            <li>气质判断：通过素颜参考片确定主风格方向</li>
+            <li>光线预案：自然光、棚灯、混合光三套备选</li>
+            <li>妆造匹配：妆面厚薄与服装材质协同考虑</li>
+            <li>镜头语言：焦段与机位服务于人物比例</li>
+          </ul>
+        </div>
+        <img src="https://images.unsplash.com/photo-1516726817505-f5ed825624d8?auto=format&fit=crop&w=800&q=70" alt="美女模特写真风格解析——摄影棚内模特与摄影师沟通布光方案" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" class="section-alt" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag-chip">拍摄指南</span>
+        <h2 id="guide-title">美女模特写真拍摄指南：从准备到成片的完整流程</h2>
+        <p>一份可执行的拍摄清单，帮助模特与摄影团队在有限时间内获得稳定、可预期的画面质量。</p>
+      </div>
+      <div class="split">
+        <img src="https://images.unsplash.com/photo-1552693673-1bf958298935?auto=format&fit=crop&w=800&q=70" alt="美女模特写真拍摄指南——模特在镜前做妆造准备" loading="lazy">
+        <div>
+          <h3>拍摄前：把不确定性降到最低</h3>
+          <p>拍摄前三天确认服装数量与风格统一性，提前试妆或至少确定妆面参考图。拍摄前一晚减少高盐饮食、保证睡眠，避免次日面部浮肿。与摄影师确认集合时间、场地动线以及是否需要准备替换鞋履。</p>
+          <h3>拍摄中：节奏与信任感同样重要</h3>
+          <p>进入拍摄状态后，前二十分钟通常用于热身，不必追求立刻出片。摄影师会通过聊天、示范动作与即时回看建立信任，模特只需关注呼吸与眼神落点。美女模特写真中，眼神的方向与下巴的高低往往比手部动作更影响画面质感。</p>
+          <h3>拍摄后：选片与调色思路</h3>
+          <p>选片建议按「表情—轮廓—氛围」三个维度筛选，每组风格保留两到三张代表作即可。调色阶段统一色温与肤色表现，避免不同风格混杂导致整体观感割裂。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag-chip">写真资讯</span>
+        <h2 id="news-title">近期美女模特写真动态与观察</h2>
+        <p>来自拍摄现场的进度记录、风格趋势判断与妆造灵感，为你的下一次写真计划提供参考。</p>
+      </div>
+      <div class="article-grid">
+        <article class="article">
+          <span class="date">2026-11-28</span>
+          <h3>冬季人像趋势：低饱和色调回归</h3>
+          <p>相比高饱和的浓厚色彩，这一季的美女模特写真更强调灰调与肤色通透度，背景简化、服装统一，观感更加耐看。</p>
+        </article>
+        <article class="article">
+          <span class="date">2026-11-21</span>
+          <h3>裸妆质感升级：从水光到哑光</h3>
+          <p>哑光肌在硬光下的表现更干净，适合光影叙事类写真；而水光肌配合窗侧柔光，依旧是自然系人像的可靠选择。</p>
+        </article>
+        <article class="article">
+          <span class="date">2026-11-15</span>
+          <h3>中焦段人像回温的原因</h3>
+          <p>85mm 与 105mm 焦段在人像压缩与背景虚化上依然稳定，尤其适合需要突出神态细节的美女模特写真创作。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="section-alt" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag-chip">常见问题</span>
+        <h2 id="faq-title">关于美女模特写真的常见疑问</h2>
+        <p>点击问题查看解答，帮助你在预约与拍摄之前做好充分准备。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">素人没有模特经验，可以拍美女模特写真吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>完全可以。多数出镜者都没有专业模特经验，团队会在拍摄前进行动作与表情引导，并通过即时回看帮助调整。前二十分钟作为热身，节奏放松，更容易自然出片。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">一次写真拍摄大概需要多长时间？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>通常单组风格需要两到三小时，包含妆造、布光与拍摄；若计划拍摄两到三种风格，建议预留半天时间。时间充裕有助于保证光线调度与模特状态。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">拍摄前需要自己准备服装和妆容吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以根据风格方案共同确定。清透自然风建议自备简洁基础款，都市与光影类风格由团队提供造型建议。妆容由化妆师完成，提前沟通参考图可以减少临场调整。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">成片交付包含修图吗，多久可以拿到？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>交付包含基础调色与精修。一般选片后七到十个工作日内完成初版，修改确认后提供高清成片。若有加急需求，可在拍摄前说明。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="cta">
+        <h2 id="contact-title">预约你的专属美女模特写真</h2>
+        <p>留下拍摄需求与期望风格，我们会在一个工作日内回复档期与方案建议。也欢迎先浏览画廊，收藏你喜欢的作品作为沟通参考。</p>
+        <a class="btn btn-primary" href="#gallery">先去看作品画廊</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>美女模特写真</h3>
+        <p style="font-size:.9rem;max-width:26rem">专注人像写真创作与拍摄服务，覆盖自然清透、都市高级、光影叙事与复古胶片等风格，为每位出镜者留下值得珍藏的影像作品。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#gallery">作品画廊</a></li>
+          <li><a href="#style">风格解析</a></li>
+          <li><a href="#guide">拍摄指南</a></li>
+          <li><a href="#news">写真资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务信息</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">预约拍摄</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 美女模特写真 · 人像摄影作品与拍摄指南</span>
+      <span>更新于 2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  'use strict';
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 卡片筛选与搜索 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var filterBtns = Array.prototype.slice.call(document.querySelectorAll('.filter-btn'));
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var resultHint = document.getElementById('resultHint');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '').toLowerCase();
+      var text = (card.textContent || '').toLowerCase();
+      var matchFilter = (currentFilter === 'all') || tags.indexOf(currentFilter) !== -1;
+      var matchKw = (kw === '') || tags.indexOf(kw) !== -1 || text.indexOf(kw) !== -1;
+      var show = matchFilter && matchKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    var oldEmpty = document.querySelector('#cardGrid .empty');
+    if(oldEmpty) oldEmpty.remove();
+    if(visible === 0){
+      var empty = document.createElement('div');
+      empty.className = 'empty';
+      empty.textContent = '没有找到匹配的美女模特写真作品，试试更换关键词或选择「全部」风格。';
+      document.getElementById('cardGrid').appendChild(empty);
+    }
+    resultHint.textContent = '共展示 ' + visible + ' 组美女模特写真作品';
+  }
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      currentFilter = btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchBtn.addEventListener('click', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 点赞 / 收藏 / 复制链接 */
+  document.getElementById('cardGrid').addEventListener('click', function(e){
+    var btn = e.target.closest('button');
+    if(!btn) return;
+    if(btn.classList.contains('like-btn')){
+      var numEl = btn.querySelector('.like-num');
+      var n = parseInt(numEl.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      numEl.textContent = liked ? (n + 1) : (n - 1);
+      btn.firstChild.textContent = liked ? '♥ ' : '♡ ';
+      showToast(liked ? '已点赞，感谢你的支持' : '已取消点赞');
+    }
+    if(btn.classList.contains('save-btn')){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已收藏该组美女模特写真' : '已取消收藏');
+    }
+    if(btn.classList.contains('copy-btn')){
+      var card = btn.closest('.card');
+      var titleEl = card.querySelector('h3');
+      var link = location.href.split('#')[0] + '#gallery';
+      var done = function(){ showToast('链接已复制，可分享该组写真'); };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(done).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+      }else{
+        showToast('当前环境不支持自动复制，请手动复制地址栏链接');
+      }
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  var faqList = document.getElementById('faqList');
+  faqList.addEventListener('click', function(e){
+    var q = e.target.closest('.faq-q');
+    if(!q) return;
+    var item = q.closest('.faq-item');
+    var isOpen = item.classList.contains('open');
+    Array.prototype.forEach.call(faqList.querySelectorAll('.faq-item'), function(it){
+      it.classList.remove('open');
+      it.querySelector('.faq-q').setAttribute('aria-expanded','false');
+    });
+    if(!isOpen){
+      item.classList.add('open');
+      q.setAttribute('aria-expanded','true');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.site-nav a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.setAttribute('aria-current', a.getAttribute('href') === '#' + en.target.id ? 'true' : 'false');
+          });
+        }
+      });
+    }, { rootMargin: '-45% 0px -50% 0px', threshold: 0 });
+    sections.forEach(function(s){ io.observe(s); });
+  }
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "美女模特写真",
+  "url": "https://example.com/",
+  "description": "美女模特写真专业展示平台，汇聚时尚人像、光影造型与写真拍摄指南。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "美女模特写真",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://example.com/logo.png"
+    }
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "素人没有模特经验，可以拍美女模特写真吗？",
+      "acceptedAnswer": { "@type": "Answer", "text": "完全可以。多数出镜者都没有专业模特经验，团队会在拍摄前进行动作与表情引导，并通过即时回看帮助调整。" }
+    },
+    {
+      "@type": "Question",
+      "name": "一次写真拍摄大概需要多长时间？",
+      "acceptedAnswer": { "@type": "Answer", "text": "通常单组风格需要两到三小时，包含妆造、布光与拍摄；若计划拍摄两到三种风格，建议预留半天时间。" }
+    },
+    {
+      "@type": "Question",
+      "name": "拍摄前需要自己准备服装和妆容吗？",
+      "acceptedAnswer": { "@type": "Answer", "text": "可以根据风格方案共同确定。清透自然风建议自备简洁基础款，都市与光影类风格由团队提供造型建议，妆容由化妆师完成。" }
+    },
+    {
+      "@type": "Question",
+      "name": "成片交付包含修图吗，多久可以拿到？",
+      "acceptedAnswer": { "@type": "Answer", "text": "交付包含基础调色与精修。一般选片后七到十个工作日内完成初版，修改确认后提供高清成片。" }
+    }
+  ]
+}
+</script>
+</body>
+</html>
